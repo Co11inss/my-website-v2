@@ -43,4 +43,19 @@ export const experiences: ExperienceItem[] = [
     ],
     technologies: ['Java', 'z/OS', 'Node.js', 'React', 'SQL', 'Git', 'Jira'],
   },
+  {
+    id: 'exp-hursley-club',
+    company: 'Hursley Sports and Social Club',
+    position: 'Software Engineer Volunteer',
+    duration: 'Aug 2022 - Jul 2023',
+    location: 'Hursley, UK',
+    description:
+      'Built and maintained a web application to manage bookings and memberships for the club, alongside my internship at IBM.',
+    highlights: [
+      'Developed a web application to manage bookings and memberships for the club, covering the full flow from sign-up through to reservation.',
+      'Implemented user authentication, booking management, and payment processing.',
+      'Enhanced the user interface for better usability based on feedback from club members.',
+    ],
+    technologies: ['JavaScript', 'HTML', 'CSS', 'React', 'Node.js'],
+  },
 ];
