@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Briefcase, Calendar } from 'lucide-react';
+import { Briefcase, Calendar, MapPin } from 'lucide-react';
 import Section from './ui/Section';
 import { experiences } from '../data/experience';
 
@@ -48,17 +48,38 @@ const Experience: React.FC = () => {
                     <div className="font-medium text-dark-800 dark:text-dark-100">
                       {exp.company}
                     </div>
-                    <div className="flex items-center text-dark-500 dark:text-dark-400 text-sm">
-                      <Calendar size={14} className="mr-1" />
-                      <span>{exp.duration}</span>
+                    <div className={`flex items-center gap-3 text-dark-500 dark:text-dark-400 text-sm ${
+                      index % 2 === 0 ? 'md:justify-end' : ''
+                    }`}>
+                      <span className="flex items-center">
+                        <Calendar size={14} className="mr-1" />
+                        {exp.duration}
+                      </span>
+                      <span className="flex items-center">
+                        <MapPin size={14} className="mr-1" />
+                        {exp.location}
+                      </span>
                     </div>
                   </div>
                   
                   <p className="text-dark-600 dark:text-dark-300 mb-4">
                     {exp.description}
                   </p>
+
+                  {/* Bullets always read left-aligned, even in the right-aligned
+                      column of the alternating timeline. */}
+                  <ul className="text-left space-y-2 mb-4">
+                    {exp.highlights.map(highlight => (
+                      <li
+                        key={highlight}
+                        className="relative pl-5 text-sm text-dark-600 dark:text-dark-300 before:absolute before:left-0 before:top-2 before:h-1.5 before:w-1.5 before:rounded-full before:bg-primary-500"
+                      >
+                        {highlight}
+                      </li>
+                    ))}
+                  </ul>
                   
-                  <div className="flex flex-wrap gap-2">
+                  <div className={`flex flex-wrap gap-2 ${index % 2 === 0 ? 'md:justify-end' : ''}`}>
                     {exp.technologies.map(tech => (
                       <span
                         key={tech}

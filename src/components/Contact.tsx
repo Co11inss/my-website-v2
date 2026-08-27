@@ -332,13 +332,14 @@ const Contact: React.FC = () => {
               Let's Connect
             </h3>
             <p className="text-dark-600 dark:text-dark-300 mb-6">
-              I'm currently available for freelance work. If you have a project 
-              that needs specialized attention or want to discuss potential opportunities, 
-              don't hesitate to reach out.
+              I'm always open to talking about Go, distributed systems, or
+              interesting engineering problems. If you'd like to discuss a
+              potential opportunity or just compare notes, don't hesitate to
+              reach out.
             </p>
             <div className="flex space-x-4">
               <a
-                href="https://github.com/johndoe"
+                href="https://github.com/Co11inss"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 bg-dark-100 dark:bg-dark-700 text-dark-700 dark:text-dark-200 hover:bg-primary-100 dark:hover:bg-primary-900/30 hover:text-primary-800 dark:hover:text-primary-300 rounded-full transition-colors"
@@ -359,7 +360,7 @@ const Contact: React.FC = () => {
                 </svg>
               </a>
               <a
-                href="https://linkedin.com/in/johndoe"
+                href="https://linkedin.com/in/collins-aniro-667050223/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 bg-dark-100 dark:bg-dark-700 text-dark-700 dark:text-dark-200 hover:bg-primary-100 dark:hover:bg-primary-900/30 hover:text-primary-800 dark:hover:text-primary-300 rounded-full transition-colors"

@@ -1,9 +1,37 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ExternalLink, Github } from 'lucide-react';
+import { Code2, ExternalLink, Github } from 'lucide-react';
 import Section from './ui/Section';
 import Card from './ui/Card';
 import { projects } from '../data/projects';
+
+// Repo-backed projects use GitHub's live preview card. Those cards are
+// rate-limited (HTTP 429) when several are requested at once, and projects
+// without a public repo have no card at all, so both cases fall back to a
+// titled placeholder rather than a broken image.
+const ProjectImage: React.FC<{ src?: string; title: string }> = ({ src, title }) => {
+  const [failed, setFailed] = useState(false);
+
+  if (!src || failed) {
+    return (
+      <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-primary-500/20 to-primary-900/40 dark:from-primary-800/30 dark:to-dark-900">
+        <Code2 size={28} className="mr-2 text-primary-700 dark:text-primary-400" />
+        <span className="text-lg font-bold text-dark-800 dark:text-white">{title}</span>
+      </div>
+    );
+  }
+
+  return (
+    <img
+      src={src}
+      alt={title}
+      loading="lazy"
+      decoding="async"
+      onError={() => setFailed(true)}
+      className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+    />
+  );
+};
 
 const Projects: React.FC = () => {
   const [filter, setFilter] = useState<'all' | 'featured'>('all');
@@ -16,7 +44,7 @@ const Projects: React.FC = () => {
     <Section
       id="projects"
       title="My Projects"
-      subtitle="A selection of my recent work, personal projects, and client collaborations."
+      subtitle="A selection of what I've been building, straight from my GitHub."
       className="bg-dark-50 dark:bg-dark-800/30"
     >
       <div className="mb-8 flex justify-center md:justify-start">
@@ -54,11 +82,7 @@ const Projects: React.FC = () => {
           >
             <Card className="h-full flex flex-col">
               <div className="relative h-48 w-full overflow-hidden">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
-                />
+                <ProjectImage src={project.image} title={project.title} />
               </div>
               <div className="p-6 flex-grow flex flex-col">
                 <h3 className="text-xl font-bold text-dark-900 dark:text-white mb-2">

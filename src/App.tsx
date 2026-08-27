@@ -17,7 +17,7 @@ function App() {
         <main>
           <Hero />
           <About />
-          {/* <Projects /> */}
+          <Projects />
           <Experience />
           <Skills />
           <Contact />

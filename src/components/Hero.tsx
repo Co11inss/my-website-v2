@@ -108,14 +108,15 @@ const Hero: React.FC = () => {
               className="mb-6"
             >
               <span className="inline-block px-3 py-1 bg-primary-100 dark:bg-primary-900/50 text-primary-700 dark:text-primary-300 rounded-full text-sm font-medium mb-4">
-                Software Engineer
+                Software Developer @ bet365
               </span>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 text-dark-900 dark:text-white leading-tight">
                 <span className="block">Hi, I'm Collins Aniro</span>
                 {/* <span className="block text-primary-600 dark:text-primary-500">Transforming ideas into reality</span> */}
               </h1>
               <p className="text-lg md:text-xl text-dark-600 dark:text-dark-200 max-w-xl mx-auto md:mx-0">
-                
+                Go engineer specialising in high-performance distributed systems
+                and real-time pricing engines.
               </p>
             </motion.div>
 

@@ -5,10 +5,10 @@ import Section from './ui/Section';
 
 const About: React.FC = () => {
   const stats = [
-    { icon: <Code size={24} />, value: '2+', label: 'Years Experience' },
-    { icon: <Briefcase size={24} />, value: '10+', label: 'Projects Completed' },
+    { icon: <Code size={24} />, value: '2+', label: 'Years at bet365' },
+    { icon: <Briefcase size={24} />, value: '10+', label: 'Sports Verticals Shipped' },
     { icon: <GraduationCap size={24} />, value: 'BSc', label: 'Computer Science and Mathematics' },
-    { icon: <Map size={24} />, value: 'UK and Remote', label: 'Work Location' },
+    { icon: <Map size={24} />, value: 'Manchester, UK', label: 'Based In' },
   ];
 
   return (
@@ -26,24 +26,28 @@ const About: React.FC = () => {
           >
             <div className="prose prose-lg dark:prose-invert max-w-none">
               <p className="text-lg text-dark-700 dark:text-dark-200 mb-4">
-                Motivated student completing a BSc (Hons) Computer Science and
-                Mathematics degree dedicated to improving skills through hands-on
-                learning and development work. Proficient in mobile and desktop
-                development environments. Well-organized and collaborative team
-                player with strong communication and analytical abilities
+                I'm a Go engineer at bet365 in Manchester, specialising in
+                high-performance distributed systems and real-time pricing
+                engines. I have a track record of delivering latency-critical
+                features at scale across 10+ sports verticals and regulated
+                markets.
               </p>
-              
+
               <p className="text-lg text-dark-700 dark:text-dark-200 mb-4">
-                My journey in software development began during my undergraduate studies 
-                in Computer Science, where I discovered my love for problem-solving and 
-                creating digital solutions. Since then, I've been constantly learning and 
-                expanding my skill set to stay at the forefront of modern software development.
+                Day to day that means performance engineering on critical-path
+                services, building sports verticals like Golf BetBuilder from
+                the ground up, and leading migrations across multiple verticals
+                without regressions. I care about the unglamorous parts:
+                benchmarking, load testing, and the observability that catches
+                problems before users do.
               </p>
-              
+
               <p className="text-lg text-dark-700 dark:text-dark-200">
-                When I'm not coding, you can find me exploring new technologies.
-                I believe in writing clean, maintainable code and creating applications that 
-                not only meet technical requirements but also provide exceptional user experiences.
+                Before bet365 I interned at IBM in Hursley, working on
+                Operational Decision Manager for z/OS, and I graduated from
+                Nottingham Trent University in 2024 with a BSc in Computer
+                Science and Mathematics. Outside of work I build in Go and
+                React Native — trading systems, message queues, and mobile apps.
               </p>
             </div>
           </motion.div>
@@ -84,11 +88,11 @@ const About: React.FC = () => {
             className="mt-8 bg-primary-50 dark:bg-dark-800 p-6 rounded-lg border border-primary-100 dark:border-dark-700"
           >
             <h3 className="text-xl font-semibold text-dark-900 dark:text-white mb-2">
-              I'm Currently Available For Freelance Work
+              Let's Connect
             </h3>
             <p className="text-dark-600 dark:text-dark-300 mb-4">
-              If you're looking for a developer to bring your ideas to life, I'm here to help.
-              Let's create something amazing together.
+              I'm always happy to talk about distributed systems, Go, or
+              interesting engineering problems. Feel free to reach out.
             </p>
             <a 
               href="#contact" 

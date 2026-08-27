@@ -5,14 +5,14 @@ const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
   
   const socialLinks = [
-    { icon: <Github size={18} />, href: 'https://github.com/johndoe', label: 'GitHub' },
-    { icon: <Linkedin size={18} />, href: 'https://linkedin.com/in/johndoe', label: 'LinkedIn' },
+    { icon: <Github size={18} />, href: 'https://github.com/Co11inss', label: 'GitHub' },
+    { icon: <Linkedin size={18} />, href: 'https://linkedin.com/in/collins-aniro-667050223/', label: 'LinkedIn' },
     { icon: <Mail size={18} />, href: 'mailto:collinsaniro@gmail.com', label: 'Email' },
   ];
 
   const navItems = [
     { name: 'About', href: '#about' },
-    { /* name: 'Projects', href: '#projects'  */},
+    { name: 'Projects', href: '#projects' },
     { name: 'Experience', href: '#experience' },
     { name: 'Skills', href: '#skills' },
     { name: 'Contact', href: '#contact' },
